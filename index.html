@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lumen Calendar</title>
+<meta http-equiv="refresh" content="0; url=calendar.html">
+<style>
+  html,body{height:100%;margin:0}
+  body{
+    display:flex;align-items:center;justify-content:center;
+    font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+    background:#f2f3fa;color:#16182b;
+  }
+  .box{text-align:center;padding:32px}
+  .dot{
+    width:52px;height:52px;margin:0 auto 16px;border-radius:50%;
+    background:linear-gradient(135deg,#6d5dfc,#9457fa 52%,#c86bf0);
+    animation:pulse 1.4s ease-in-out infinite;
+  }
+  @keyframes pulse{0%,100%{transform:scale(1);opacity:.85}50%{transform:scale(1.12);opacity:1}}
+  p{font-size:14px;color:#666c85;margin:0 0 6px}
+  a{color:#6d5dfc;font-size:14px;text-decoration:none;font-weight:600}
+  a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+  <div class="box">
+    <div class="dot"></div>
+    <p>正在打开 Lumen 日历…</p>
+    <a href="calendar.html">如果没有自动跳转，点这里</a>
+  </div>
+</body>
+</html>
